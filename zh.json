@@ -1,0 +1,18 @@
+{
+  "messages": {
+    "welcome": "你好 {name}, 欢迎来到 {app}",
+    "bye": "再见, {name}",
+    "error": {
+      "timeout": "请求在 %d 秒后超时",
+      "not_found": "UNTRANSLATED"
+    }
+  },
+  "ui": {
+    "save": "保存",
+    "cancel": "取消",
+    "loading": "UNTRANSLATED"
+  },
+  "extra": {
+    "legacy": "遗留的多余 key"
+  }
+}

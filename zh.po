@@ -1,0 +1,21 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "messages.welcome"
+msgstr "你好 {name}, 欢迎来到 {app}"
+
+msgid "messages.bye"
+msgstr "再见, {name}"
+
+msgid "messages.error.timeout"
+msgstr "请求在 %d 秒后超时"
+
+msgid "ui.save"
+msgstr "保存"
+
+msgid "ui.cancel"
+msgstr "取消"
+
+msgid "ui.loading"
+msgstr ""

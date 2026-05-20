@@ -1,0 +1,15 @@
+{
+  "messages": {
+    "welcome": "Hello {name}, welcome to {app}",
+    "bye": "Goodbye, {name}",
+    "error": {
+      "not_found": "Page %s not found",
+      "timeout": "Request timed out after %d seconds"
+    }
+  },
+  "ui": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "loading": "Loading..."
+  }
+}
